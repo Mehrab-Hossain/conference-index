@@ -563,6 +563,7 @@
     "2026.insights",
     "2026.isa",
     "2026.iscls",
+    "2026.iwclul",
     "2026.iwsds",
     "2026.iwslt",
     "2026.kallm",
@@ -663,7 +664,7 @@
     "2026.woah",
     "2026.wslp"
   ],
-  "generated_at": "2026-12-13T20:57:34.854380+00:00",
+  "generated_at": "2026-12-15T00:40:41.864487+00:00",
   "source": "https://github.com/acl-org/acl-anthology/tree/master/data/xml",
   "tracked_venue_prefixes": [
     "acl",
