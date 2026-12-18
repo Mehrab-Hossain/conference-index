@@ -519,6 +519,7 @@
     "2026.chum",
     "2026.cl",
     "2026.cl4health",
+    "2026.cleartext",
     "2026.climatenlp",
     "2026.clinicalnlp",
     "2026.clpsych",
@@ -664,7 +665,7 @@
     "2026.woah",
     "2026.wslp"
   ],
-  "generated_at": "2026-12-17T12:27:45.585809+00:00",
+  "generated_at": "2026-12-18T12:01:50.783254+00:00",
   "source": "https://github.com/acl-org/acl-anthology/tree/master/data/xml",
   "tracked_venue_prefixes": [
     "acl",
